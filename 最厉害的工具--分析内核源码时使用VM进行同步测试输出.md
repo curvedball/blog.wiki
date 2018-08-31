@@ -5,6 +5,14 @@ clfs_systemd版本 + linux4.12.4z内核 ===> hello.img
 
 
 ***
+linux平台上读书和分析代码的**## 四大金刚**：
+sogou输入法
+PDF编辑器: FoxitReader
+WPS编辑器: wps writer
+Source Insight (安装wine后继续安装)
+
+
+***
 =======================================================================
 
 环境搭建具体步骤
@@ -34,8 +42,12 @@ chmod a+x aaa.run     #添加执行权限
 wine si3.5.exe来安装source insight 3.5版本。
 
 
-(5)Word2007编辑器
-
+(5)WPS编辑器
+搜索"linux wps"，下载*.deb文件后，双击安装；
+点击视图-->文档结构图-->靠左
+点击样式箭头
+点击工具栏的编号的下拉箭头-->自定义编号-->自定义，让标题1、标题2、...等与编号关联起来
+wps的xxx.docx文档制作完成。
 
 
 
