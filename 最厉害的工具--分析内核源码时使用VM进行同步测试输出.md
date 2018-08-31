@@ -5,7 +5,7 @@ clfs_systemd版本 + linux4.12.4z内核 ===> hello.img
 
 
 ***
-linux平台上读书和分析代码的**## 四大金刚**：
+**四大金刚**：
 
 sogou输入法
 
